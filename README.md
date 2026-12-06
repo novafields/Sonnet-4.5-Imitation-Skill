@@ -1,4 +1,4 @@
-# Sonnet 4.5 Fiction · v0.3
+# Sonnet 4.5 Fiction · v0.4
 
 Try “Use Sonnet 4.5 Fiction to revise this chapter. Keep the events and point of view.” The [skill](SKILL.md) steers prose through instructions. It cannot guarantee a match.
 
@@ -10,7 +10,7 @@ Compare iteration 1 of [GPT‑6 Sol](https://eqbench.com/results/creative-writin
 - In *Darkroom Revelations*, GPT quickly turns humming into banter. Sonnet lets us in on why the narrator needs to break the silence.
 - In *The Last Outpost*, GPT brings another customer into the joke early. Sonnet gives the bartender time to speculate about the stranger and price the jacket in months of wages.
 
-The common experiment is to give a perception time to become a personal interpretation. Version 0.3 includes nine original worked examples, guidance on sustaining a chapter and a revision pass. See the [evaluation protocol](EVALUATION.md) for the full comparison.
+The common experiment is to give a perception time to become a personal interpretation. Version 0.4 includes ten original worked examples, guidance on sustaining a chapter and a revision pass. See the [evaluation protocol](EVALUATION.md) for the full comparison.
 
 ## Blind comparison
 
