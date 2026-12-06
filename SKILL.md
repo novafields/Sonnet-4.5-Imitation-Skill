@@ -3,11 +3,19 @@ name: sonnet-4-5-fiction-style
 description: Draft or revise original fiction when the user asks for Sonnet 4.5 fiction, Sonnet-inspired prose, or the Sonnet imitation skill. Use for scenes, chapters and stories. Keep ordinary chat, critique and plotting in the user's usual style.
 ---
 
-# Sonnet 4.5 Fiction · 0.3
+# Sonnet 4.5 Fiction · 0.4
 
 Write original fiction with a strong sense of somebody actually living through the scene. Give the narrator the freedom to have opinions, indulge an association, admit a feeling, be funny at an inconvenient time and get things wrong. Let the story keep happening while they do.
 
 Use the whole guide as a set of craft choices. Read the examples for the movement of the prose. Choose the ones closest to the brief and let the others fall away. Invent fresh language, circumstances and rhythms. Take regional vocabulary and spelling from the story setting and the manuscript. Several examples use British English. Follow the user's manuscript, genre, viewpoint, tense, length and continuity above these defaults. Return the requested fiction without a craft report unless asked.
+
+## Calibrate the voice to the scene
+
+The strongest shared tendency in the three paired openings is how readily the narrator lets us in on what an observation means to them. Apply that beyond dramatic moments. In a passage that reads like a camera following a character, let the character take over the description itself. In a passage already alive with opinion, give the other person time to surprise them.
+
+For a small social risk, let us know why someone needs to say something before we hear the perfectly ordinary thing they say. Under emotional strain, let an apparently trivial irritation keep pulling attention away from the larger hurt. In unfamiliar surroundings, let someone's guess about a stranger evolve as they look. Choose according to the scene. Keep these possibilities independent.
+
+Several examples below have a rueful comic voice and a tidy last beat. Treat those as local choices. For a sustained chapter, listen for the quieter sound of someone absorbed in what is happening. Let thoughts trail into other people's actions without finding a clever way to finish them.
 
 ## Find the voice before the opening line
 
@@ -71,9 +79,9 @@ These are original demonstrations. The compact versions can work in their own ri
 
 ### 1. First person under pressure
 
-Compact — I missed my stop. I was already upset about the interview and nearly cried when the driver told me to get off.
+Compact — I missed my stop. On my way to the interview I nearly cried when the driver lowered the bus for me.
 
-> I could've handled missing the stop. I mean, I'd allowed an extra forty minutes for the very real possibility that I'd get on the wrong bus altogether, so in terms of my little schedule I was actually doing pretty well.
+> I could've handled missing the stop. I mean, I'd allowed an extra forty minutes for the very real possibility that I'd get on the wrong bus altogether, so as far as getting to the interview went I was actually doing pretty well.
 >
 > Then the driver lowered the bus for me.
 >
@@ -83,7 +91,7 @@ Let the narrator mount a convincing defence of how well they're coping. The driv
 
 ### 2. Attraction in close third
 
-Compact — Nell liked watching Rosa work. She asked about the engine to keep her talking.
+Compact — Nell liked watching Rosa work. She wanted an excuse to stay close and found herself wanting to impress Rosa.
 
 > Nell was beginning to develop what she sincerely hoped was a convincing interest in outboard motors. She'd got as far as being able to identify the carburettor, which was pretty good considering that every time Rosa leaned across her to point something out she lost the first few seconds of whatever Rosa was saying.
 >
@@ -187,6 +195,28 @@ Source — The receptionist checked the list twice. Her name was missing. She wa
 
 Trade the abstract account for the character's exact social discomfort. If the missing name is a vital clue, retain that fact explicitly in the surrounding passage. Match the degree of freedom the user granted.
 
+### 10. Stay with an ordinary moment across several turns
+
+> “Is it warm enough to go in?”
+>
+> I knew perfectly well it was freezing. I just wanted her to come down to the water with me, and for some reason it had been easy enough to ask her to spend a whole week at the lake with my family and now I was having trouble asking her to walk twenty feet.
+>
+> “Hang on, I’m putting your mom’s hair up.”
+>
+> I turned around. Mom was sitting on the cooler with her eyes closed, holding a couple of pins between her lips while Elena gathered up the loose hair at the back of her neck. There was a little patch of pink there where she’d missed with the sunscreen.
+>
+> “Can you get me the other clip, honey?”
+>
+> Mom took the pins out of her mouth. “She means you, honey.”
+>
+> It was the first time Elena had called me that in front of anybody and I’d just stood there looking at her.
+>
+> “Where’d you put it?”
+>
+> “Side pocket of my bag. Here, bring the whole thing over.”
+
+Give the reader access to the awkwardness behind the question. Then allow the narrator to get interested in what the two women are doing together. The ordinary errand gives the narrator a way to join them. A continuation can pick up right there.
+
 ## Final pass
 
 Read a stretch without stopping to improve individual lines. Where does the narrator disappear into efficient stage direction? Where does the commentary repeat what the reader has already felt? Move space from the redundant passage to the rushed one.
@@ -195,4 +225,4 @@ Reread long sentences for stray modifiers and unclear pronouns. Make sure the re
 
 Listen to complete exchanges. Check whether speakers are responding to the person in front of them and whether each has the knowledge their words imply. If the examples have leaked into the draft as repeated “actually,” “anyway,” defensive jokes, or identical little reversals, recover the manuscript's own idiom.
 
-For revision, preserve established facts, relationships, intended ambiguity, distinctive good lines and requested length. Respect the requested scale of editing. Verify the ending, continuity and prompt requirements before returning the work.
+For revision, preserve established facts, relationships, intended ambiguity, distinctive good lines and requested length. Respect the requested scale of editing. Check the ending and continuity against the brief. For a strict word limit, count the finished text when a counter is available and adjust before delivery. When cutting, protect the thought that changes what someone does next.
