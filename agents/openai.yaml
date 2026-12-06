@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sonnet 4.5 Fiction"
+  short_description: "Draft and revise fiction in a Sonnet-inspired voice"
+  default_prompt: "Use $sonnet-4-5-fiction-style to write this scene in the viewpoint character’s voice."
